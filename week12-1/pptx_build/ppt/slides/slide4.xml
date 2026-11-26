@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+      <p:grpSpPr/>
+            <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="10" name="Cat"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="380000"/><a:ext cx="10800000" cy="300000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1400" b="1">
+              <a:solidFill><a:srgbClr val="107C41"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>CHAPTER 02 ‧ STANDARD PIPELINE</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="11" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="680000"/><a:ext cx="10800000" cy="550000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="2800" b="1">
+              <a:solidFill><a:srgbClr val="003366"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>航運物流從原始髒資料到分析資料庫之五大演進階段</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr><p:cNvPr id="12" name="Line"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1280000"/><a:ext cx="10800000" cy="0"/></a:xfrm>
+          <a:prstGeom prst="line"><a:avLst/></a:prstGeom>
+          <a:ln w="19050"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:pic>
+        <p:nvPicPr>
+          <p:cNvPr id="40" name="PipelinePic"/>
+          <p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr>
+          <p:nvPr/>
+        </p:nvPicPr>
+        <p:blipFill>
+          <a:blip r:embed="rId2"/>
+          <a:stretch><a:fillRect/></a:stretch>
+        </p:blipFill>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1500000"/><a:ext cx="5800000" cy="4800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:ln w="9525"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:pic>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="41" name="PipeCard"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6700000" y="1500000"/><a:ext cx="4800000" cy="4800000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="42" name="PipeText"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6900000" y="1700000"/><a:ext cx="4400000" cy="4400000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>【第 1 階段】結構審查與型別統一</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>檢查欄位定義，肉眼速查靠左文字與靠右數值，避免型別混淆。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>【第 2 階段】格式清洗與去除冗餘</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>運用 TRIM 去除空白、UPPER 統一英文大寫、SUBSTITUTE 清除貨幣代碼。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>【第 3 階段】主鍵查核與重複剔除</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>鎖定提單號 (BL_NO) 唯一性，精準剔除重複登記之貨載。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>【第 4 階段】缺漏補全與極端值修正</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>依櫃型自動補算 TEU，排查並修正小於 0 負數異常毛重。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>【第 5 階段】防呆驗證與分析交付</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>建立港口下拉驗證清單，歸檔乾淨標準庫進行樞紐分析與報表彙整。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>
+</p:sld>

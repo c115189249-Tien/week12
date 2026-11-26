@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+      <p:grpSpPr/>
+            <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="10" name="Cat"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="380000"/><a:ext cx="10800000" cy="300000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1400" b="1">
+              <a:solidFill><a:srgbClr val="107C41"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>CHAPTER 08 ‧ REFERENCES &amp; SUMMARY</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="11" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="680000"/><a:ext cx="10800000" cy="550000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="2800" b="1">
+              <a:solidFill><a:srgbClr val="003366"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>第八章：國際航運法規引用與前處理總結</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr><p:cNvPr id="12" name="Line"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1280000"/><a:ext cx="10800000" cy="0"/></a:xfrm>
+          <a:prstGeom prst="line"><a:avLst/></a:prstGeom>
+          <a:ln w="19050"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="110" name="CardRef1"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1500000"/><a:ext cx="5400000" cy="4800000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="111" name="TextRef1"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="900000" y="1700000"/><a:ext cx="5000000" cy="4400000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>權威引用與外部自學資源：</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>1. Microsoft Support</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>   &apos;Clean data in Excel: Top tips for formatting and standardizing data&apos;, Microsoft Documentation, 2024.</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>2. IMO 國際海事組織</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>   SOLAS 公約 Chapter VI - VGM 貨櫃總重驗證操作準則 (MSC.1/Circ.1475).</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>3. 聯合國 UNECE</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>   UN/LOCODE 國際海港五字代碼標準資料庫.</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>4. Hadley Wickham</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>   &apos;Tidy Data&apos;, Journal of Statistical Software, 2014.</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>5. 交通部航港局</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>   國際海運貨櫃運輸與港口代碼作業手冊.</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="112" name="CardRef2"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6300000" y="1500000"/><a:ext cx="5200000" cy="4800000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F1F5F9"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="113" name="TextRef2"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6500000" y="1700000"/><a:ext cx="4800000" cy="4400000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>🎉 恭喜完成 Excel 基礎資料前處理課程！</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>資料前處理雖是資料分析中最繁瑣的一環，但也是決定航運分析成敗的基石。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>只要熟練掌握本教材的「三大原則」、「五大階段」與「七大函數」，未來的艙位預估、運費結算與排船規劃必能事半功倍！</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>📂 配套完整教學資源：</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>- 教學手冊：航運行政人員Excel基礎資料前處理操作教學手冊.docx</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>- 示範檔：航運事務示範資料_30筆_Raw.csv</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>- 練習檔：航運事務綜合情境練習題_300筆_Raw.csv</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>- 網頁版：航運行政人員Excel基礎資料前處理操作教學手冊_互動簡報.html</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>
+</p:sld>

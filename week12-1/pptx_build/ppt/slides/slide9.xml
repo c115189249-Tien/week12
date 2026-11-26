@@ -1,0 +1,405 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+      <p:grpSpPr/>
+            <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="10" name="Cat"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="380000"/><a:ext cx="10800000" cy="300000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1400" b="1">
+              <a:solidFill><a:srgbClr val="107C41"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>CHAPTER 06 ‧ 300-ROW MULTI-SCENARIO CASE</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="11" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="680000"/><a:ext cx="10800000" cy="550000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="2800" b="1">
+              <a:solidFill><a:srgbClr val="003366"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>第六章：300筆航運四大核心情境綜合練習題</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr><p:cNvPr id="12" name="Line"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1280000"/><a:ext cx="10800000" cy="0"/></a:xfrm>
+          <a:prstGeom prst="line"><a:avLst/></a:prstGeom>
+          <a:ln w="19050"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="90" name="CardSc_90"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1500000"/><a:ext cx="5200000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="91" name="TextSc_90"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="885800" y="1700000"/><a:ext cx="4800000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>Scenario A：泛太平洋線</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>港口：USLAX, USLGB, USOAK, USNYC</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>運費：,700 - ,200</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>挑戰：美元字串混合、複合日期斜線點號混用、高低櫃 TEU 權重核算。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="92" name="CardSc_92"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6100000" y="1500000"/><a:ext cx="5200000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="93" name="TextSc_92"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6300000" y="1700000"/><a:ext cx="4800000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>Scenario B：歐地北歐線</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>港口：NLRTM, DEHAM, BEANR, GBFXT</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>運費：,000 - ,400</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>挑戰：提單重複匯入排查、小寫櫃號轉大寫、VGM 負數毛重警示。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="94" name="CardSc_94"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="3900000"/><a:ext cx="5200000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="95" name="TextSc_94"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="885800" y="4100000"/><a:ext cx="4800000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>Scenario C：地中海專線</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>港口：FRLEH, ITGOA, ESBCN</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>運費：,600 - ,300</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>挑戰：空值運費補全、裝卸港大小寫不一、Prepaid/Collect 付款分流。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="96" name="CardSc_96"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6100000" y="3900000"/><a:ext cx="5200000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="97" name="TextSc_96"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="6300000" y="4100000"/><a:ext cx="4800000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>Scenario D：亞洲近洋線</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>港口：JPTYO, CNSHA, SGSIN, MYPKG, THBKK</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>運費： - ,350</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1650" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>挑戰：20GP 輕載補全、歐洲慣用日月年反向解析、港口代碼防呆。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>
+</p:sld>

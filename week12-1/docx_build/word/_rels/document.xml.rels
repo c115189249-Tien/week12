@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rIdStyles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>
+  <Relationship Id="rIdHeader1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/header" Target="header1.xml"/>
+  <Relationship Id="rIdFooter1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>
+  <Relationship Id="rId101" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig1_1_excel_interface.png"/>
+  <Relationship Id="rId102" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig2_1_workflow_pipeline.png"/>
+  <Relationship Id="rId103" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig3_1_text_to_columns.png"/>
+  <Relationship Id="rId104" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig3_2_remove_duplicates.png"/>
+  <Relationship Id="rId105" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig4_1_cleaning_formulas.png"/>
+  <Relationship Id="rId106" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig5_1_data_validation.png"/>
+</Relationships>

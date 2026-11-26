@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+      <p:grpSpPr/>
+            <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="2" name="BgCard"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="685800"/><a:ext cx="10820400" cy="5486400"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F1F5F9"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="3" name="Badge"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="1200000" y="1200000"/><a:ext cx="9792000" cy="400000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr algn="ctr"/>
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" b="1">
+              <a:solidFill><a:srgbClr val="1F4E79"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>國際物流與航運行政資訊化專案培訓</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="H1"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="1200000" y="1800000"/><a:ext cx="9792000" cy="1600000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr algn="ctr"/>
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="4400" b="1">
+              <a:solidFill><a:srgbClr val="003366"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>MS Excel 基礎資料分析與前處理</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="4400" b="1">
+              <a:solidFill><a:srgbClr val="003366"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>實戰操作指引教學</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="5" name="Sub"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="1500000" y="3600000"/><a:ext cx="9192000" cy="800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr algn="ctr"/>
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="2000" >
+              <a:solidFill><a:srgbClr val="475569"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>專為航運行政人員打造：從介面導覽、資料清洗常識到 30 筆示範與 300 筆多情境演練</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="6" name="Meta"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="1200000" y="4800000"/><a:ext cx="9792000" cy="600000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr algn="ctr"/>
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" b="1">
+              <a:solidFill><a:srgbClr val="64748B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>編撰單位：航運數據分析教學小組   |   示範工具：MS Excel 365 / 2021   |   適用對象：航運行政新手 / 初學者</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>
+</p:sld>

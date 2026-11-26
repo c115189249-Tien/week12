@@ -1,0 +1,569 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+      <p:grpSpPr/>
+            <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="10" name="Cat"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="380000"/><a:ext cx="10800000" cy="300000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1400" b="1">
+              <a:solidFill><a:srgbClr val="107C41"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>CHAPTER 02 ‧ PREPROCESSING ESSENTIALS</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="11" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="680000"/><a:ext cx="10800000" cy="550000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="2800" b="1">
+              <a:solidFill><a:srgbClr val="003366"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>第二章：航運髒資料 (Dirty Data) 六大型態與風險防範</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr><p:cNvPr id="12" name="Line"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1280000"/><a:ext cx="10800000" cy="0"/></a:xfrm>
+          <a:prstGeom prst="line"><a:avLst/></a:prstGeom>
+          <a:ln w="19050"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="30" name="Card_30"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1500000"/><a:ext cx="3400000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="31" name="Text_30"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="885800" y="1700000"/><a:ext cx="3000000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>1. 首尾冗餘空白</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>例：&apos; EVER GIVEN &apos;</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>風險：VLOOKUP 查無此船、樞紐分析將同一港口拆成兩筆。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>對策：套用 TRIM 函數清除。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="32" name="Card_32"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="4400000" y="1500000"/><a:ext cx="3400000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="33" name="Text_32"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="4600000" y="1700000"/><a:ext cx="3000000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>2. 英文大小寫混亂</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>例：&apos;emcu1029384&apos;</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>風險：海關系統判定為相異櫃號引發退單罰款。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>對策：套用 UPPER 函數轉大寫。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="34" name="Card_34"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="8100000" y="1500000"/><a:ext cx="3400000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="35" name="Text_34"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="8300000" y="1700000"/><a:ext cx="3000000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>3. 偽數值文字串</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>例：&apos;$ 2,850.00&apos;</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>風險：SUM 加總為 0，運費報表失真。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>對策：SUBSTITUTE 配合 VALUE 轉數值。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="36" name="Card_36"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="3900000"/><a:ext cx="3400000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="37" name="Text_36"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="885800" y="4100000"/><a:ext cx="3000000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>4. 日期格式混雜</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>例：03/04/2026 (日月年 vs 月日年)</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>風險：時間排序錯亂，月度營收抓不到正確軸線。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>對策：資料剖析統一為 YMD。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="38" name="Card_38"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="4400000" y="3900000"/><a:ext cx="3400000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="39" name="Text_38"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="4600000" y="4100000"/><a:ext cx="3000000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>5. 重複登記提單</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>例：同一 BL_NO 匯入 2 次</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>風險：艙位利用率虚胖超過 100%。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>對策：移除重複項並勾選 BL_NO。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="40" name="Card_40"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="8100000" y="3900000"/><a:ext cx="3400000" cy="2200000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="41" name="Text_40"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="8300000" y="4100000"/><a:ext cx="3000000" cy="1800000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>6. 負數異常與空值</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>例：毛重 -500 KG、漏填 TEU</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>風險：威脅船舶吃水與 SOLAS 公約合規。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1600" >
+              <a:solidFill><a:srgbClr val="1E293B"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>對策：IF/ISBLANK 補全與條件警示。</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>
+</p:sld>

@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr>
+      <p:grpSpPr/>
+            <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="10" name="Cat"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="380000"/><a:ext cx="10800000" cy="300000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1400" b="1">
+              <a:solidFill><a:srgbClr val="107C41"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>CHAPTER 01 ‧ INTERFACE ARCHITECTURE</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="11" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="680000"/><a:ext cx="10800000" cy="550000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="2800" b="1">
+              <a:solidFill><a:srgbClr val="003366"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>第一章：Excel 核心操作介面與航運工作區配置</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr><p:cNvPr id="12" name="Line"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1280000"/><a:ext cx="10800000" cy="0"/></a:xfrm>
+          <a:prstGeom prst="line"><a:avLst/></a:prstGeom>
+          <a:ln w="19050"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="20" name="Card1"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="685800" y="1500000"/><a:ext cx="5200000" cy="4800000"/></a:xfrm>
+          <a:prstGeom prst="roundRect"><a:avLst><a:gd name="adj" fmla="val 4000"/></a:avLst></p:prstGeom>
+          <a:solidFill><a:srgbClr val="F8FAFC"/></a:solidFill>
+          <a:ln w="12700"><a:solidFill><a:srgbClr val="E2E8F0"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="21" name="Text1"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm><a:off x="900000" y="1700000"/><a:ext cx="4800000" cy="4400000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:noFill/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" rtlCol="0">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+                  <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>● 功能區標籤 (Ribbon Tabs)</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>  - 【資料】前處理核心：排序篩選、資料剖析、移除重複項。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>  - 【常用】數值校正：金額幣別、日期格式與文字型別轉換。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>  - 【公式】運算除錯：插入函數精靈、追蹤前置字元。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>● 資料編輯列 (Formula Bar)</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>  - 檢視儲存格真實內容與底層公式。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>  - 辨識文字型數字 (如帶有 &apos;$&apos; 或空格之偽數值)。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>● 儲存格位址系統與 F4 絕對參照</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>  - 相對參照 (A2)：隨拖曳公式平移。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>  - 絕對參照 ($A$2)：按 F4 鍵鎖定整船總運費欄位，防止向下計算佔比時出現 #DIV/0! 除以零錯誤。</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t></a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>💡 航運初學者速查法：</a:t>
+          </a:r>
+        </a:p>        <a:p>
+          <a:pPr />
+          <a:r>
+            <a:rPr lang="zh-TW" altLang="en-US" sz="1700" >
+              <a:solidFill><a:srgbClr val="334155"/></a:solidFill>
+              <a:latin typeface="Calibri"/>
+              <a:ea typeface="Microsoft JhengHei"/>
+            </a:rPr>
+            <a:t>純數值與正確日期預設【靠右對齊】；純文字預設【靠左對齊】。若運費靠左，代表已被判定為純文字！</a:t>
+          </a:r>
+        </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:pic>
+        <p:nvPicPr>
+          <p:cNvPr id="22" name="Pic1"/>
+          <p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr>
+          <p:nvPr/>
+        </p:nvPicPr>
+        <p:blipFill>
+          <a:blip r:embed="rId2"/>
+          <a:stretch><a:fillRect/></a:stretch>
+        </p:blipFill>
+        <p:spPr>
+          <a:xfrm><a:off x="6100000" y="1600000"/><a:ext cx="5400000" cy="4500000"/></a:xfrm>
+          <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+          <a:ln w="9525"><a:solidFill><a:srgbClr val="CBD5E1"/></a:solidFill></a:ln>
+        </p:spPr>
+      </p:pic>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>
+</p:sld>
